@@ -1,8 +1,8 @@
 ---
-title: Gestion du réseau
+title: Gestion de l'hologe
 parent: Gestion de l'hôte Proxmox VE
 layout: default
-nav_order: 2
+nav_order: 4
 ---
 
 # Synchronisation de l'horloge dans Proxmox VE

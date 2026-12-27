@@ -2,7 +2,7 @@
 title: Gestion du réseau
 parent: Gestion de l'hôte Proxmox VE
 layout: default
-nav_order: 2
+nav_order: 1
 ---
 
 # Gestion du réseau dans Proxmox VE

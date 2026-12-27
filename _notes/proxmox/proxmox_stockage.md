@@ -1,5 +1,5 @@
 ---
-title: Gestion du réseau
+title: Gestion du stockage
 parent: Gestion de l'hôte Proxmox VE
 layout: default
 nav_order: 3
