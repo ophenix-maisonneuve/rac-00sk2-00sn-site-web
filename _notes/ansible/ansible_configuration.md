@@ -81,7 +81,7 @@ Répéter pour `srv02`, `srv03` et `srv04`, puis tester :
 ssh ansible@srv01
 ```
 
-Si une phrase de passe protège la clé privée. L'utilitaire **`ssh-agent`** permet de la déverrouiller une fois pour plusieurs connexions :
+Si une phrase de passe protège la clé privée, l'utilitaire **`ssh-agent`** permet de la déverrouiller une fois pour plusieurs connexions :
 
 ```bash
 eval "$(ssh-agent -s)"
