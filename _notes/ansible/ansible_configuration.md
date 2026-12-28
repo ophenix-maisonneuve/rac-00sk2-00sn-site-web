@@ -194,7 +194,7 @@ Filtrer les résultats :
 ansible srv01 -m ansible.builtin.setup -a 'filter=ansible_distribution_release'
 ```
 
-## 8. Vérifications finales
+## 7. Vérifications finales
 
 - Le noeud de contrôle dispose d'Ansible.
 - Les noms des hôtes sont correctement résolus.
