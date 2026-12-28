@@ -368,7 +368,6 @@ Le récapitulatif final (*PLAY RECAP*) présente les résultats par hôte. **Ré
 
 ## Références
 
-- Olivier Phénix, *Ansible 05 (Manuels de jeux)*, présentation PowerPoint, support de cours fourni.
 - Ansible Community Documentation, [Ansible playbooks](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_intro.html).
 - Ansible Community Documentation, [Using variables](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_variables.html).
 - Ansible Community Documentation, [Conditionals](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_conditionals.html).
