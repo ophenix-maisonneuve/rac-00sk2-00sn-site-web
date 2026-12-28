@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Installation d'Ansible
 parent: Automatisation - Ansible
 nav_order: 1

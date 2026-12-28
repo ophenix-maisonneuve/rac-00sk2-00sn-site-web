@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Configuration d'Ansible
 parent: Automatisation - Ansible
 nav_order: 2
