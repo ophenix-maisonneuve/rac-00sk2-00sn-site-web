@@ -3,6 +3,7 @@ layout: default
 title: Inventaire Ansible
 parent: Automatisation - Ansible
 nav_order: 3
+published: false
 ---
 
 # Gestion de l'inventaire Ansible

@@ -3,6 +3,7 @@ layout: default
 title: Commandes ad hoc
 parent: Automatisation - Ansible
 nav_order: 5
+published: false
 ---
 
 # Commandes ad hoc avec Ansible

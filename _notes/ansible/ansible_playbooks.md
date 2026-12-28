@@ -3,6 +3,7 @@ layout: default
 title: Playbooks
 parent: Automatisation - Ansible
 nav_order: 6
+published: false
 ---
 
 # Manuels de jeux (*playbooks*) avec Ansible
